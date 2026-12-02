@@ -1,16 +1,117 @@
-# React + Vite
+# Lunyx Crochê
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+<p align="center">
+  <img src="public/logo-lunyx.svg" alt="Lunyx Crochê" width="180" />
+</p>
 
-Currently, two official plugins are available:
+<p align="center">
+  Uma experiência digital para apresentar peças artesanais feitas à mão, com carinho e personalidade.
+</p>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Sobre o projeto
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+A **Lunyx Crochê** é um projeto de loja virtual desenvolvido para uma marca de produtos artesanais em crochê.
 
-## Expanding the Oxlint configuration
+O objetivo é criar uma vitrine digital elegante, intuitiva e responsiva, permitindo que os visitantes conheçam as peças, explorem as categorias e descubram o universo da marca.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+O projeto está em desenvolvimento e faz parte da minha jornada de aprendizado em desenvolvimento Front-end.
+
+## Tecnologias utilizadas
+
+- React
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- Bootstrap Icons
+- Git e GitHub
+
+## Funcionalidades em desenvolvimento
+
+- [x] Estrutura inicial da aplicação
+- [x] Cabeçalho com navegação
+- [x] Seção principal (Hero)
+- [x] Apresentação das categorias de produtos
+- [x] Efeitos de interação e animações
+- [ ] Vitrine de produtos
+- [ ] Página de detalhes dos produtos
+- [ ] Integração com back-end
+- [ ] Banco de dados MySQL
+- [ ] Carrinho de compras
+
+## Identidade visual
+
+A identidade visual da Lunyx busca transmitir delicadeza, sofisticação e aconchego, utilizando tons terrosos e neutros.
+
+**Paleta de cores:**
+
+- Terracota: `#7A2E1F`
+- Areia: `#EADCCB`
+- Marrom: `#5B3A2E`
+- Rosé: `#C48B7E`
+- Creme: `#F7EFE6`
+
+## Como executar o projeto
+
+Certifique-se de ter o Node.js instalado.
+
+**1. Clone o repositório:**
+
+```bash
+git clone https://github.com/FernandaSelva/lunyx.git
+```
+
+**2. Entre na pasta do projeto:**
+
+```bash
+cd lunyx
+```
+
+**3. Instale as dependências:**
+
+```bash
+npm install
+```
+
+**4. Inicie o servidor de desenvolvimento:**
+
+```bash
+npm run dev
+```
+
+Depois, acesse o endereço disponibilizado pelo Vite no terminal.
+
+## Estrutura do projeto
+
+```text
+lunyx/
+├── public/
+│   ├── favicon.svg
+│   └── logo-lunyx.svg
+├── src/
+│   ├── assets/
+│   ├── components/
+│   │   ├── Header.jsx
+│   │   ├── Header.css
+│   │   ├── categorias.jsx
+│   │   └── categoria.css
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+## Objetivo de aprendizado
+
+Este projeto está sendo desenvolvido com o propósito de praticar e aprofundar conhecimentos em React, componentização, organização de código, estilização e integração entre Front-end e Back-end.
+
+---
+
+<p align="center">
+  Desenvolvido com carinho por <strong>Fernanda Selva</strong> 💗
+</p>
