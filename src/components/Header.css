@@ -1,0 +1,67 @@
+
+/* Cabeçalho principal */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 5%;
+  background-color: #F7EFE6;
+}
+
+/* Logo */
+.logo img {
+  width: 100px;
+  height: auto;
+}
+
+/* Links de navegação */
+.header nav {
+  display: flex;
+  gap: 30px;
+}
+
+
+.header nav a {
+  position: relative;
+  text-decoration: none;
+  color: #5B3A2E;
+  transition: color 0.3s ease;
+  font: 500 0.875rem  'Poppins', sans-serif;
+}
+
+.header nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 2px;
+  background-color: #7A2E1F;
+  transition: width 0.3s ease;
+}
+
+.header nav a:hover {
+  color: #7A2E1F;
+}
+
+.header nav a:hover::after {
+  width: 100%;
+}
+
+
+/* Ícones */
+.header-icons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+
+.header-icons button {
+  background: none;
+  border: none;
+  color: #7A2E1F;
+  font: 1rem  'Poppins', sans-serif;
+  cursor: pointer;
+}
+
