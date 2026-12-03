@@ -4,7 +4,7 @@ import "./Header.css";
   return (
     <header className="header">
       <div className="logo">
-        <a href="/">
+        <a href="#inicio">
         <img src="../../public/logo-lunyx.svg" alt="lunyx crochê" />
         </a>
       </div>
