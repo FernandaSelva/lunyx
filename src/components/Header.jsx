@@ -1,11 +1,12 @@
 import "./Header.css";
+import logoLunyx from "../assets/logo-lunyx.svg";
 
  export default function Header() {
   return (
     <header className="header">
       <div className="logo">
         <a href="#inicio">
-        <img src={`${import.meta.env.BASE_URL}logo-lunyx.svg`} alt="lunyx crochê" />
+        <img src={logoLunyx} alt="lunyx crochê" />
         </a>
       </div>
 
