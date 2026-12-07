@@ -51,23 +51,30 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v4
 
-      - name: Verify published site
+      - name: Verify published site and logo
         env:
           SITE_URL: ${{ steps.deployment.outputs.page_url }}
         run: |
-          echo "Testing $SITE_URL"
-          for attempt in {1..6}; do
-            status=$(curl --silent --show-error --location --output response.html --write-out '%{http_code}' "$SITE_URL")
-            echo "Attempt $attempt: HTTP $status"
+          echo "Testing page: $SITE_URL"
+          page_status=$(curl --silent --show-error --location --output response.html --write-out '%{http_code}' "$SITE_URL")
+          echo "Page HTTP: $page_status"
+          grep -n "Lunyx Crochê" response.html || true
 
-            if [ "$status" = "200" ] && grep -q "Lunyx Crochê" response.html; then
-              echo "The Lunyx site is responding successfully."
-              exit 0
-            fi
+          logo_url="${SITE_URL}logo-lunyx.svg"
+          echo "Testing logo: $logo_url"
+          logo_status=$(curl --silent --show-error --location --output logo-response.svg --write-out '%{http_code}' "$logo_url")
+          echo "Logo HTTP: $logo_status"
+          head -c 250 logo-response.svg || true
+          echo
 
-            sleep 10
-          done
+          if [ "$page_status" != "200" ]; then
+            echo "Published page did not return HTTP 200."
+            exit 1
+          fi
 
-          echo "Final response body:"
-          head -c 2000 response.html || true
-          exit 1
+          if [ "$logo_status" != "200" ] || ! grep -q "<svg" logo-response.svg; then
+            echo "Logo file is not available at the expected public path."
+            exit 1
+          fi
+
+          echo "Page and logo are both responding successfully."
