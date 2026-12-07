@@ -5,7 +5,7 @@ import "./Header.css";
     <header className="header">
       <div className="logo">
         <a href="#inicio">
-        <img src="../../public/logo-lunyx.svg" alt="lunyx crochê" />
+        <img src={`${import.meta.env.BASE_URL}logo-lunyx.svg`} alt="lunyx crochê" />
         </a>
       </div>
 
